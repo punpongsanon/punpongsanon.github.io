@@ -937,7 +937,35 @@ poster_list:
     code: 
     demo: 
     doi: https://doi.org/10.1145/3828643.3858279
-    remark: 
+    remark: Poster
+    accept_rate: 
+    prize: 
+
+  - title: Demonstration of ChewTect&#58; Designing Temporal Food Texture via Computational Molding
+    event: In Adjunct Proceedings of the 11th ACM Symposium on Computational Fabrication (SCF 2026)
+    event-web: https://scf.acm.org/2026/
+    pages: Article No. 4
+    date: December 2026
+    team: Yamato Miyatake, Aoi Yamada, Huaishu Peng and <u>Parinya Punpongsanon</u>
+    pdf: 
+    code: 
+    demo: 
+    doi: https://doi.org/10.1145/3828643.3858028
+    remark: Demonstration
+    accept_rate: 
+    prize: 
+
+  - title: Demonstration of TastePrint&#58; A 3D Food Printing System for Layer-wise Taste Distribution via Airbrushed Liquid Seasoning
+    event: In Adjunct Proceedings of the 11th ACM Symposium on Computational Fabrication (SCF 2026)
+    event-web: https://scf.acm.org/2026/
+    pages: Article No. 6
+    date: December 2026
+    team: Yamato Miyatake and <u>Parinya Punpongsanon</u>
+    pdf: 
+    code: 
+    demo: 
+    doi: https://doi.org/10.1145/3828643.3858029
+    remark: Demonstration
     accept_rate: 
     prize: 
 
@@ -951,8 +979,8 @@ poster_list:
     code: 
     demo: 
     doi: https://doi.org/10.1145/3822517.3849950
-    remark: 
-    accept_rate: 
+    remark: Poster
+    accept_rate: 76%
     prize: 
 
   - title: VR環境における顔面アクションユニットを用いた感情認識手法
@@ -965,7 +993,7 @@ poster_list:
     code: 
     demo: 
     doi: 
-    remark: In Japanese
+    remark: In Japanese (Poster)
     accept_rate: 
     prize: 
     
@@ -1049,7 +1077,7 @@ poster_list:
     code: 
     demo: 
     doi: https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202502214327983120
-    remark: In Japanese
+    remark: In Japanese (Poster)
     accept_rate: 
     prize: 
 
@@ -1063,7 +1091,7 @@ poster_list:
     code: 
     demo: 
     doi: https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202502290399490561
-    remark: In Japanese
+    remark: In Japanese (Poster)
     accept_rate: 
     prize: 
 
@@ -1133,7 +1161,7 @@ poster_list:
     code: 
     demo: 
     doi: 
-    remark: In Japanese, Poster
+    remark: In Japanese (Poster)
     accept_rate: 
     prize: 
 
