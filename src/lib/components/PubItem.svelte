@@ -3,7 +3,7 @@
 </script>
 
 <div class="pub-item">
-	{#if item.team}{@html item.team}. {/if}<b>{@html item.title}</b>{#if item.event},
+	{#if item.team}{@html item.team}.{' '}{/if}<b>{@html item.title}</b>{#if item.event},
 		<i><a href={item['event-web']} target="_blank" rel="noopener">{@html item.event}</a></i>{/if}.
 	{#if item.pages}{@html item.pages}, {/if}
 	{#if item.date}{@html item.date}.{/if}

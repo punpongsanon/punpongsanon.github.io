@@ -12,6 +12,28 @@ categories:
 
 projects:
 
+  - title: ViQuid&#58; Modulating Subjective Magnitude Estimation of Virtual Liquid during Static Grasping using Coupled Vibrotactile Profiles
+    system-name:
+    gif: assets/research/ACCESS_2026_ViQuid.png
+    conference: IEEE Access
+    conference-web: https://ieeexplore.ieee.org/document/11831127
+    status:
+    authors: Natthaphon Hatsakornkhanachok, <u>Parinya Punpongsanon</u>.
+    doi: https://doi.org/10.1109/ACCESS.2026.3761427
+    pdf:
+    code:
+    demo:
+    slides:
+    talk:
+    poster:
+    project-web:
+    abstract-less: We present ViQuid, a new method for modulating the subjective magnitude estimate of virtual liquids through various coupled vibrotactile profiles delivered via an unmodified consumer VR controller. Unlike pseudo-haptic techniques that depend on hand motion, ViQuid targets static grasping, in which the vessel is held still while liquid accumulates&#8212;the dominant posture in virtual chemistry laboratories.
+    abstract-more: Under the tested conditions, reported magnitudes generally increased with nominal frequency, flattening between roughly 250 and 400 Hz, and we fitted a logarithmic group-level mapping (R&#178; = 0.21) between vibrotactile profile and estimated weight. Evaluating this model in an exploratory follow-up study (N = 10) yielded a Mean Absolute Percentage Error (MAPE) of 25&#8211;28%, with estimates ordered as intended (p &lt; .001). These findings indicate that coupled vibrotactile profiles can shift subjective magnitude estimates in VR, offering a promising solution for immersive training, virtual laboratories, and gamification applications.
+    tag:
+    category:
+      - xR
+      - human perception
+
   - title: TastePrint&#58; A 3D Food Printing System for Layer-wise Taste Distribution via Airbrushed Liquid Seasoning
     system-name:
     gif: assets/research/SCF_2026_TastePrint.jpg

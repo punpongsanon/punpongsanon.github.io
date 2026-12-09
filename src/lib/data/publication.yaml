@@ -1,4 +1,19 @@
 journal_list:
+  - title: ViQuid&#58; Modulating Subjective Magnitude Estimation of Virtual Liquid during Static Grasping using Coupled Vibrotactile Profiles
+    event: IEEE Access
+    event-web: https://ieeexplore.ieee.org/document/11831127
+    pages: Early Access
+    date: December 2026
+    team: Natthaphon Hatsakornkhanachok and <u>Parinya Punpongsanon</u>
+    pdf:
+    code:
+    demo:
+    doi: https://doi.org/10.1109/ACCESS.2026.3761427
+    remark: Open Access
+    accept_rate:
+    impact_factor: 3.6 (2024)
+    prize:
+
   - title: TastePrint&#58; A 3D food printing system for layer-wise taste distribution via airbrushed liquid seasoning
     event: Applied Food Research
     event-web: https://www.sciencedirect.com/journal/applied-food-research
@@ -26,6 +41,7 @@ journal_list:
     doi: https://doi.org/10.3389/fnut.2025.1641849
     remark:
     accept_rate:
+    impact_factor: 5.2 (2025)
     prize: 
     
   - title: Reconfigurable Soft Pneumatic Actuators Using Multi-Material Self-Healing Polymers
@@ -40,6 +56,7 @@ journal_list:
     doi: https://doi.org/10.1109/LRA.2025.3554971
     remark:
     accept_rate:
+    impact_factor: 5.3 (2024)
     prize: 
     
   - title: Visually Manipulating Perceived Food Texture in Projection Mapping
@@ -82,6 +99,7 @@ journal_list:
     doi: https://doi.org/10.1007/s00158-023-03686-7
     remark: 
     accept_rate:
+    impact_factor: 3.6 (2023)
     prize: 
     
   - title: 食品3Dプリンタと人工知能による食体験の向上に関する研究
@@ -110,6 +128,7 @@ journal_list:
     doi: https://doi.org/10.1016/j.cag.2023.07.010
     remark: 
     accept_rate:
+    impact_factor: 2.6 (2023)
     prize: 
     
   - title: Food DX Through Unobtrusive Edible Tags using Food 3D Printing
@@ -138,6 +157,7 @@ journal_list:
     doi: https://doi.org/10.1109/TVCG.2023.3247104
     remark: 
     accept_rate:
+    impact_factor: 4.7 (2023)
     prize: 
     
   - title: Editorial&#58; Supernatural enhancements of perception, interaction, and collaboration in mixed reality
@@ -152,6 +172,7 @@ journal_list:
     doi: https://doi.org/10.3389/frvir.2023.1132921
     remark: 
     accept_rate:
+    impact_factor: 3.9 (2023)
     prize: 
     
   - title: NSTO&#58; Neural Synthesizing Topology Optimization for Modulated Structure Generation
@@ -166,6 +187,7 @@ journal_list:
     doi: https://doi.org/10.1111/cgf.14700
     remark: 
     accept_rate:
+    impact_factor: 2.5 (2022)
     prize: 
     
   - title: XR-LIVE&#58; Enhancing Asynchronous Shared-Space Demonstrations with Spatial-temporal Assistive Toolsets for Effective Learning in Immersive Virtual Laboratories
@@ -208,7 +230,7 @@ journal_list:
     doi: https://doi.org/10.1038/s42256-021-00417-9
     remark:
     accept_rate:
-    impact_factor: 16.65 (2020)
+    impact_factor: 25.898 (2021)
     prize:
     
   - title: Multifocal Stereoscopic Projection Mapping
@@ -223,6 +245,7 @@ journal_list:
     doi: https://doi.org/10.1109/TVCG.2021.3106486
     remark: 
     accept_rate: 19.46%
+    impact_factor: 5.226 (2021)
     prize: Best Journal Paper Award
     
   - title: Directionally Decomposing Structured Light for Projector Calibration
@@ -237,6 +260,7 @@ journal_list:
     doi: https://doi.org/10.1109/TVCG.2021.3106511
     remark: 
     accept_rate: 19.46%
+    impact_factor: 5.226 (2021)
     prize: 
     
   - title: SoftPrint&#58; Investigating Haptic Softness Perception of 3D Printed Soft Object in FDM 3D Printers
@@ -251,6 +275,7 @@ journal_list:
     doi: https://doi.org/10.2352/J.ImagingSci.Technol.2021.65.4.040406
     remark: 
     accept_rate: 
+    impact_factor: 0.578 (2021)
     prize: 
     
   - title: FleXeen&#58; Visually Manipulating Perceived Fabric Bending Stiffness in Spatial Augmented Reality
@@ -265,6 +290,7 @@ journal_list:
     doi: https://doi.org/10.1109/TVCG.2018.2871044
     remark: 
     accept_rate: 
+    impact_factor: 4.579 (2020)
     prize: 
     
   - title: Efficient Information Sharing Techniques between Workers of Heterogeneous Tasks in 3D CVE
@@ -293,6 +319,7 @@ journal_list:
     doi: http://dx.doi.org/10.1109/TVCG.2016.2586071
     remark: 
     accept_rate: 
+    impact_factor: 3.078 (2017)
     prize: 
     
   - title: SoftAR&#58; Visually Manipulating Haptic Softness Perception in Spatial Augmented Reality
@@ -307,6 +334,7 @@ journal_list:
     doi: http://dx.doi.org/10.1109/TVCG.2015.2459792
     remark: 
     accept_rate: 
+    impact_factor: 1.400 (2015)
     prize: Best Student Research Award
     
   - title: Projection-based Visualization of Tangential Deformation of Nonrigid Surface by Deformation Estimation Using Infrared Texture
@@ -321,6 +349,7 @@ journal_list:
     doi: http://dx.doi.org/10.1007/s10055-014-0256-y
     remark: 
     accept_rate: 
+    impact_factor: 1.146 (2015)
     prize: 
     
 paper_list:
