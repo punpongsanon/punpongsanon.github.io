@@ -336,11 +336,11 @@ ipc_list:
 
   - conference: ACM CHI
     url: https://chi2025.acm.org/for-authors/presenting/papers/selecting-a-subcommittee#Design
-    year: 2025 (Design area), 2022 (Design area), 2021 (Design area)
+    year: 2027, 2026 (Design area), 2025 (Design area), 2022 (Design area), 2021 (Design area)
    
   - conference: ACM DIS
     url: 
-    year: 2026 (Artifact area)
+    year: 2027 (Artifact area), 2026 (Artifact area)
    
   - conference: ACM TEI
     url: https://tei.acm.org/2021/participate/work-in-progress/
@@ -383,6 +383,9 @@ ipc_list:
     year: 2026
     
 reviewer_list:
+
+  - conference: ECTI-CIT
+    year: 2026
 
   - conference: Wiley Advanced Science
     year: 2026
